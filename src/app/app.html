@@ -1,0 +1,17 @@
+<igx-grid [data]="data()" [groupingExpressions]="groupingExpressions" height="800px">
+  <igx-column field="orderId" header="注文ID"></igx-column>
+  <igx-column
+    field="customer"
+    header="顧客"
+    [groupable]="true"
+    [groupingComparer]="customerGroupingComparer"
+    [sortStrategy]="customerSortStrategy"
+  ></igx-column>
+  <igx-column field="region" header="地域"></igx-column>
+  <igx-column
+    field="amount"
+    header="金額"
+    dataType="number"
+    [formatter]="formatCurrency"
+  ></igx-column>
+</igx-grid>
